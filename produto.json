@@ -1,0 +1,16 @@
+{
+    
+    "image": "<img src='img/macarrão.jpg' width='100px'>",
+    "name": "Macarrão de Sêmola Parafuso Galo Pacote 500g",
+    "price": "R$29,90",
+
+    "name2": "Arroz Tipo 1 Camil Pacote 5kg",
+    "price2": "R$18,79",
+    "image2": "<img src='img/Arroz.jpg' width='100px'>",
+
+    "name3": "Feijão Carioca Tipo 1 CAMIL Pacote 1kg",
+    "price3": "R$9,99",
+    "image3": "<img src='img/feijão.jpg' width='100px'>"
+
+
+}
